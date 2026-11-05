@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=azdo-tui
+Exec=alacritty --hold -e /home/jevdheyd/.local/bin/azdo
+Type=Application
+Terminal=false
+Icon=utilities-terminal
