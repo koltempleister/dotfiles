@@ -9,7 +9,7 @@
       "Read(**/.aws/**)",
       "Read(**/.ssh/**)",
       "Bash(**/.env/**)",
-      "Write(**/.env/**)"
+      "Edit(**/.env/**)"
     ]
   },
   "enabledPlugins": {
