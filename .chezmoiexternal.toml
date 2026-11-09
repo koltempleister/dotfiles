@@ -34,3 +34,6 @@
 ["wiki"]
     type = "git-repo"
     url = "git@github.com:koltempleister/wiki.git"
+[".oh-my-zsh-custom/custom/themes/spaceship-prompt"]
+    type="git-repo"
+    url = "https://github.com/spaceship-prompt/spaceship-prompt.git"
