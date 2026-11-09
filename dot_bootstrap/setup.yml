@@ -108,6 +108,7 @@
               - jiratui
               - pyenv 
               - pyenv-virtualenv
+              - herdr
             update_homebrew: true
       become: true
       become_user: "{{ remote_regular_user }}"
