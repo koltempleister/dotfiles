@@ -9,10 +9,7 @@ SPACESHIP_DIR_TRUNC_REPO=false
 SPACESHIP_AZURE_SHOW=false	
 SPACESHIP_NODE_SHOW=false
 SPACESHIP_DOCKER_SHOW=false
-# Add custom Ember section
-# See: https://github.com/spaceship-prompt/spaceship-ember
-spaceship add ember
 
 # Add a custom vi-mode section to the prompt
 # See: https://github.com/spaceship-prompt/spaceship-vi-mode
-spaceship add --before char vi_mode
+#spaceship add --before char vi_mode
