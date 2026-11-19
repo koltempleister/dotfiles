@@ -38,6 +38,7 @@
           - zellij
           - dua-cli
           - socat #dependency to sandbox claude
+          - alpine #mail client
         state: present
 
     # - name: Uninstall stuff
