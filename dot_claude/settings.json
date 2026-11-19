@@ -20,5 +20,6 @@
     "enabled": true,
     "autoAllowBashIfSandboxed": true
   },
-  "theme": "dark"
+  "theme": "dark",
+  "model": "sonnet"
 }
