@@ -38,7 +38,6 @@
           - zellij
           - dua-cli
           - socat #dependency to sandbox claude
-          - alpine #mail client
         state: present
 
     # - name: Uninstall stuff
@@ -63,6 +62,7 @@
 #        mode: '0755'
 #      become: true
 
+
     - name: Securely download and run the official Homebrew installation script
       ansible.builtin.shell: |
         NONINTERACTIVE=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -83,6 +83,19 @@
 
     - name: Reload Bash Profile
       ansible.builtin.shell: source ~/.bash_profile
+
+    # - name: Check community.general version
+    #   ansible.builtin.debug:
+    #     msg: "community.general version {{ lookup('community.general.collection_version', 'community.general') }}"
+    #
+    #
+    # - name: Tap external Homebrew repository
+    #   community.general.homebrew_tap:
+    #     name: bgreenwell/tap
+    #     state: present
+    #     trust: true
+    #   become_user: "{{ remote_regular_user }}"
+
 
     - name: Install Brew packages
       block:
@@ -110,6 +123,8 @@
               - pyenv 
               - pyenv-virtualenv
               - herdr
+              - bruno
+              #- bgreenwell/tap/xleak #xls viewer tui
             update_homebrew: true
       become: true
       become_user: "{{ remote_regular_user }}"
