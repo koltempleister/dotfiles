@@ -12,14 +12,15 @@
       "Edit(**/.env/**)"
     ]
   },
+  "model": "sonnet",
   "enabledPlugins": {
     "lua-lsp@claude-plugins-official": true,
-    "php-lsp@claude-plugins-official": true
+    "php-lsp@claude-plugins-official": true,
+    "mattpocock-skills@claude-plugins-official": true
   },
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true
   },
-  "theme": "dark",
-  "model": "sonnet"
+  "theme": "dark"
 }
