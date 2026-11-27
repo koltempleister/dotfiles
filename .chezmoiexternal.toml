@@ -37,3 +37,6 @@
 [".oh-my-zsh-custom/custom/themes/spaceship-prompt"]
     type="git-repo"
     url = "https://github.com/spaceship-prompt/spaceship-prompt.git"
+[".sandboxedClaudeCode"]
+    type="git-repo"
+    url="https://github.com/CaptainMcCrank/SandboxedClaudeCode.git"
